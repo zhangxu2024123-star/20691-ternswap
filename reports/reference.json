@@ -1,0 +1,377 @@
+{
+  "schema": "ternswap-verifier-v1",
+  "order": 20691,
+  "candidate": "C:\\Users\\ZhangXu\\Documents\\deepseek-harness\\default-workspace\\b2_20261228\\20691\\solution\\workspace",
+  "started_utc": "2026-12-27T14:32:59Z",
+  "checks": [
+    {
+      "id": "B01",
+      "group": "baseline",
+      "title": "first load walks every catalog page and persists",
+      "passed": true,
+      "status": "pass"
+    },
+    {
+      "id": "B02",
+      "group": "baseline",
+      "title": "catalog refresh replaces removed items and updates versions",
+      "passed": true,
+      "status": "pass"
+    },
+    {
+      "id": "B03",
+      "group": "baseline",
+      "title": "UTF-8 names without charset parameter",
+      "passed": true,
+      "status": "pass"
+    },
+    {
+      "id": "B04",
+      "group": "baseline",
+      "title": "malformed catalog item preserves good cache",
+      "passed": true,
+      "status": "pass"
+    },
+    {
+      "id": "B05",
+      "group": "baseline",
+      "title": "mid-pagination failure commits nothing and recovers",
+      "passed": true,
+      "status": "pass"
+    },
+    {
+      "id": "B06",
+      "group": "baseline",
+      "title": "fresh load failing mid-pagination leaves no half catalog",
+      "passed": true,
+      "status": "pass"
+    },
+    {
+      "id": "B07",
+      "group": "baseline",
+      "title": "stuck cursor is a bounded schema error",
+      "passed": true,
+      "status": "pass"
+    },
+    {
+      "id": "B08",
+      "group": "baseline",
+      "title": "incremental loadMoreCatalog still works",
+      "passed": true,
+      "status": "pass"
+    },
+    {
+      "id": "B09",
+      "group": "baseline",
+      "title": "overlapping loadCatalog calls share one flight",
+      "passed": true,
+      "status": "pass"
+    },
+    {
+      "id": "B10",
+      "group": "baseline",
+      "title": "syncAll refreshes catalog and reservations",
+      "passed": true,
+      "status": "pass"
+    },
+    {
+      "id": "B11",
+      "group": "baseline",
+      "title": "older GET response never overwrites newer local state",
+      "passed": true,
+      "status": "pass"
+    },
+    {
+      "id": "B12",
+      "group": "baseline",
+      "title": "refreshReservations continues past one failure",
+      "passed": true,
+      "status": "pass"
+    },
+    {
+      "id": "T20",
+      "group": "outbox",
+      "title": "dropped connection after commit retried with same key",
+      "passed": true,
+      "status": "pass"
+    },
+    {
+      "id": "T21",
+      "group": "outbox",
+      "title": "503 after commit replays stored hold",
+      "passed": true,
+      "status": "pass"
+    },
+    {
+      "id": "T22",
+      "group": "outbox",
+      "title": "response timeout after commit adopts the hold",
+      "passed": true,
+      "status": "pass"
+    },
+    {
+      "id": "T23",
+      "group": "outbox",
+      "title": "two transient 503s then success use one key",
+      "passed": true,
+      "status": "pass"
+    },
+    {
+      "id": "T24",
+      "group": "outbox",
+      "title": "exhausted retry budget leaves pending entry recoverable",
+      "passed": true,
+      "status": "pass"
+    },
+    {
+      "id": "T25",
+      "group": "outbox",
+      "title": "terminal 422 rejected and never auto-retried",
+      "passed": true,
+      "status": "pass"
+    },
+    {
+      "id": "T26",
+      "group": "outbox",
+      "title": "slot conflict ends as slot_taken without residue",
+      "passed": true,
+      "status": "pass"
+    },
+    {
+      "id": "T27",
+      "group": "outbox",
+      "title": "concurrent reservations drain one at a time",
+      "passed": true,
+      "status": "pass"
+    },
+    {
+      "id": "T28",
+      "group": "outbox",
+      "title": "repeated taps for one intent collapse",
+      "passed": true,
+      "status": "pass"
+    },
+    {
+      "id": "T29",
+      "group": "outbox",
+      "title": "crash recovery re-arms syncing entry and adopts committed hold",
+      "passed": true,
+      "status": "pass"
+    },
+    {
+      "id": "C40",
+      "group": "cancel",
+      "title": "normal cancel persists cancelled record",
+      "passed": true,
+      "status": "pass"
+    },
+    {
+      "id": "C41",
+      "group": "cancel",
+      "title": "stale cancel conflict refreshes for review then second tap succeeds",
+      "passed": true,
+      "status": "pass"
+    },
+    {
+      "id": "C42",
+      "group": "cancel",
+      "title": "remote cancellation resolves as already_cancelled",
+      "passed": true,
+      "status": "pass"
+    },
+    {
+      "id": "C43",
+      "group": "cancel",
+      "title": "double-tapped cancel shares one request",
+      "passed": true,
+      "status": "pass"
+    },
+    {
+      "id": "C44",
+      "group": "cancel",
+      "title": "transient cancel failure keeps hold then explicit retry works",
+      "passed": true,
+      "status": "pass"
+    },
+    {
+      "id": "C45",
+      "group": "cancel",
+      "title": "conflict plus failing refresh is reported",
+      "passed": true,
+      "status": "pass"
+    },
+    {
+      "id": "C46",
+      "group": "cancel",
+      "title": "locally cancelled record is an offline no-op",
+      "passed": true,
+      "status": "pass"
+    },
+    {
+      "id": "U01",
+      "group": "widget",
+      "title": "phone launch loads every page from refresh button",
+      "passed": true,
+      "status": "pass"
+    },
+    {
+      "id": "U02",
+      "group": "widget",
+      "title": "reserve via sheet survives dropped connection",
+      "passed": true,
+      "status": "pass"
+    },
+    {
+      "id": "U03",
+      "group": "widget",
+      "title": "UI stale-review notice then second tap cancels",
+      "passed": true,
+      "status": "pass"
+    }
+  ],
+  "build": {
+    "pub_get": {
+      "exit": 0,
+      "seconds": 1.52,
+      "tail": "Resolving dependencies...\nDownloading packages...\n  flutter_lints 5.0.0 (6.0.0 available)\n  lints 5.1.1 (6.0.0 available)\n  meta 1.16.0 (1.17.0 available)\nGot dependencies!\n3 packages have newer versions incompatible with dependency constraints.\nTry `dart pub outdated` for more information.\n"
+    },
+    "analyze": {
+      "exit": 1,
+      "seconds": 4.63,
+      "tail": "Flutter assets will be downloaded from https://storage.flutter-io.cn. Make sure you trust this source!\nAnalyzing pkg...                                                \n\n   info - The import of 'dart:async' is unnecessary because all of the used elements are also provided by the import of 'package:flutter_test/flutter_test.dart' - test\\ternswap_eval_test.dart:9:8 - unnecessary_import\n   info - The private field _version could be 'final' - test\\tidebank_fake.dart:180:7 - prefer_final_fields\nwarning - The value of the field '_version' isn't used - test\\tidebank_fake.dart:180:7 - unused_field\n\n3 issues found. (ran in 2.9s)\n"
+    },
+    "flutter_test": {
+      "exit": 0,
+      "seconds": 17.89,
+      "output_tail": "Flutter assets will be downloaded from https://storage.flutter-io.cn. Make sure you trust this source!\n00:00 +0: loading D:/ternswap_scratch/ternswap_verify__hsaau6e/pkg/test/ternswap_eval_test.dart\n00:00 +0: B01 first load walks every catalog page, persists, and a normal reservation works\n00:00 +1: B02 refreshing the catalog replaces removed items and updates versions\n00:00 +2: B03 UTF-8 catalog and reservation names without a charset parameter\n00:00 +3: B04 malformed catalog item is rejected without destroying the good cache\n00:00 +4: B05 failure after the first catalog page commits nothing; next refresh recovers\n00:00 +5: B06 fresh load that fails mid-pagination leaves no half catalog\n00:00 +6: B07 a cursor that does not advance is a schema error, not an endless loop\n00:00 +7: B08 loadMoreCatalog remains a working incremental page API\n00:00 +8: B09 two overlapping loadCatalog calls share one flight\n00:00 +9: B10 syncAll refreshes both catalog versions and server-side reservation changes\n00:00 +10: B11 refreshReservations never lets an older GET overwrite a newer local state\n00:00 +11: B12 refreshReservations continues past one failing record and reports the error\n00:00 +12: T20 a dropped connection after server commit is retried with the same key and yields one hold\n00:00 +13: T21 a 503 returned after commit replays the stored hold instead of duplicating it\n00:01 +14: T22 a response timeout after commit is retried with the original key and adopts the hold\n00:01 +15: T23 two transient 503s before commit then success use one key and make one hold\n00:01 +16: T24 exhausted retry budget leaves a pending entry that a later retry sends with the same key\n00:01 +17: T25 a terminal 422 moves the entry to rejected and it is never auto-retried\n00:01 +18: T26 a slot held by someone else ends as slot_taken with no queued residue\n00:01 +19: T27 reservations queued while a send is in flight drain one at a time\n00:01 +20: T28 repeated taps for one intent while in flight collapse to one hold and one key\n00:02 +21: T29 crash recovery re-arms an interrupted syncing entry and adopts the already committed hold\n00:02 +22: C40 a normal cancel sends the cached version and persists the cancelled record\n00:02 +23: C41 stale cancel conflict refreshes for review and never blindly retries; a second explicit cancel succeeds\n00:02 +24: C42 cancel conflict caused by a remote cancellation resolves as already_cancelled\n00:02 +25: C43 a double-tapped cancel shares one request and keeps a clean notice\n00:02 +26: C44 a transient cancel failure leaves the hold untouched and a later explicit cancel works\n00:02 +27: C45 conflict followed by a failing refresh is reported and not retried until the user acts\n00:02 +28: C46 cancelling a locally cancelled record is an offline no-op with already_cancelled\n00:02 +29: U01 launch on a 390x844 phone loads every page from the refresh button\n00:03 +30: U02 reserve through the bottom sheet survives a dropped connection and shows one clean hold\n00:04 +31: U03 UI shows stale-review notice after a conflict and a second tap cancels with the refreshed version\n00:05 +32: All tests passed!\n"
+    }
+  },
+  "verdict": "ACCEPTED",
+  "scratch": "D:\\ternswap_scratch\\ternswap_verify__hsaau6e",
+  "summary": {
+    "total": 32,
+    "passed": 32,
+    "failed": 0,
+    "not_run": 0,
+    "pass_rate": 1.0,
+    "flutter_test_exit": 0,
+    "seconds": 24.25,
+    "by_group": {
+      "baseline": {
+        "passed": 12,
+        "total": 12
+      },
+      "outbox": {
+        "passed": 10,
+        "total": 10
+      },
+      "cancel": {
+        "passed": 7,
+        "total": 7
+      },
+      "widget": {
+        "passed": 3,
+        "total": 3
+      }
+    }
+  },
+  "raw_test_results": {
+    "B01 first load walks every catalog page, persists, and a normal reservation works": {
+      "ok": true
+    },
+    "B02 refreshing the catalog replaces removed items and updates versions": {
+      "ok": true
+    },
+    "B03 UTF-8 catalog and reservation names without a charset parameter": {
+      "ok": true
+    },
+    "B04 malformed catalog item is rejected without destroying the good cache": {
+      "ok": true
+    },
+    "B05 failure after the first catalog page commits nothing; next refresh recovers": {
+      "ok": true
+    },
+    "B06 fresh load that fails mid-pagination leaves no half catalog": {
+      "ok": true
+    },
+    "B07 a cursor that does not advance is a schema error, not an endless loop": {
+      "ok": true
+    },
+    "B08 loadMoreCatalog remains a working incremental page API": {
+      "ok": true
+    },
+    "B09 two overlapping loadCatalog calls share one flight": {
+      "ok": true
+    },
+    "B10 syncAll refreshes both catalog versions and server-side reservation changes": {
+      "ok": true
+    },
+    "B11 refreshReservations never lets an older GET overwrite a newer local state": {
+      "ok": true
+    },
+    "B12 refreshReservations continues past one failing record and reports the error": {
+      "ok": true
+    },
+    "T20 a dropped connection after server commit is retried with the same key and yields one hold": {
+      "ok": true
+    },
+    "T21 a 503 returned after commit replays the stored hold instead of duplicating it": {
+      "ok": true
+    },
+    "T22 a response timeout after commit is retried with the original key and adopts the hold": {
+      "ok": true
+    },
+    "T23 two transient 503s before commit then success use one key and make one hold": {
+      "ok": true
+    },
+    "T24 exhausted retry budget leaves a pending entry that a later retry sends with the same key": {
+      "ok": true
+    },
+    "T25 a terminal 422 moves the entry to rejected and it is never auto-retried": {
+      "ok": true
+    },
+    "T26 a slot held by someone else ends as slot_taken with no queued residue": {
+      "ok": true
+    },
+    "T27 reservations queued while a send is in flight drain one at a time": {
+      "ok": true
+    },
+    "T28 repeated taps for one intent while in flight collapse to one hold and one key": {
+      "ok": true
+    },
+    "T29 crash recovery re-arms an interrupted syncing entry and adopts the already committed hold": {
+      "ok": true
+    },
+    "C40 a normal cancel sends the cached version and persists the cancelled record": {
+      "ok": true
+    },
+    "C41 stale cancel conflict refreshes for review and never blindly retries; a second explicit cancel succeeds": {
+      "ok": true
+    },
+    "C42 cancel conflict caused by a remote cancellation resolves as already_cancelled": {
+      "ok": true
+    },
+    "C43 a double-tapped cancel shares one request and keeps a clean notice": {
+      "ok": true
+    },
+    "C44 a transient cancel failure leaves the hold untouched and a later explicit cancel works": {
+      "ok": true
+    },
+    "C45 conflict followed by a failing refresh is reported and not retried until the user acts": {
+      "ok": true
+    },
+    "C46 cancelling a locally cancelled record is an offline no-op with already_cancelled": {
+      "ok": true
+    },
+    "U01 launch on a 390x844 phone loads every page from the refresh button": {
+      "ok": true
+    },
+    "U02 reserve through the bottom sheet survives a dropped connection and shows one clean hold": {
+      "ok": true
+    },
+    "U03 UI shows stale-review notice after a conflict and a second tap cancels with the refreshed version": {
+      "ok": true
+    }
+  },
+  "finished_utc": "2026-12-27T14:33:23Z"
+}
